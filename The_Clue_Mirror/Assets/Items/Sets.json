@@ -1,0 +1,59 @@
+{
+    "Items":
+    [
+        {
+            "name": "",
+            "goldPrice" : 1000,
+            "type" : "Set",
+            "id" : 10
+        },
+        {
+            "name": "",
+            "goldPrice" : 1000,
+            "type" : "Set",
+            "id" : 11
+        },
+        {
+            "name": "",
+            "goldPrice" : 1000,
+            "type" : "Set",
+            "id" : 12
+        },
+        {
+            "name": "",
+            "goldPrice" : 1000,
+            "type" : "Set",
+            "id" : 13
+        },
+        {
+            "name": "",
+            "goldPrice" : 1000,
+            "type" : "Set",
+            "id" : 14
+        },
+        {
+            "name": "",
+            "goldPrice" : 1000,
+            "type" : "Set",
+            "id" : 15
+        },
+        {
+            "name": "",
+            "goldPrice" : 1000,
+            "type" : "Set",
+            "id" : 16
+        },
+        {
+            "name": "",
+            "goldPrice" : 1000,
+            "type" : "Set",
+            "id" : 17
+        },
+        {
+            "name": "",
+            "goldPrice" : 1000,
+            "type" : "Set",
+            "id" : 18
+        }
+    ]
+}

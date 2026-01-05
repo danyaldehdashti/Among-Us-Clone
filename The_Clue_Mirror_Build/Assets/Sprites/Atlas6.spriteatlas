@@ -1,0 +1,81 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Atlas6
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings:
+    - serializedVersion: 3
+      m_BuildTarget: DefaultTexturePlatform
+      m_MaxTextureSize: 8192
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: -1
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 1
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    packingSettings:
+      serializedVersion: 2
+      padding: 4
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 1
+      enableTightPacking: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 102900000, guid: 0290725a6157ba546bc90f1c279d12d3, type: 3}
+    - {fileID: 102900000, guid: 064a0f5bf0d538c4a94dee7b99c029da, type: 3}
+    - {fileID: 102900000, guid: 1770e954e52a23440b58fc369dab83e9, type: 3}
+    - {fileID: 102900000, guid: 190f02a605bb1764d8a804010daaa794, type: 3}
+    - {fileID: 102900000, guid: 8f1dd51284a4ada4da539727f2668fb1, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: de9ef651706354644b584755c6a7b105, type: 3}
+  - {fileID: 21300000, guid: 605fd6e2d65b5d541a193ce42ae2244a, type: 3}
+  - {fileID: 21300000, guid: fe4e0774fb4d4ce478a82f09b8db46ea, type: 3}
+  - {fileID: 2641698482785147981, guid: 6bbe04255ee4bf541bcfc4acd84bd92d, type: 3}
+  - {fileID: 21300000, guid: eb30b666f44c3d84d812fb869bbb619c, type: 3}
+  - {fileID: 21300000, guid: 31116837d3c326847b5e2fc12a4b5369, type: 3}
+  - {fileID: 21300000, guid: a820467793e01db4884cc41df52e7b56, type: 3}
+  - {fileID: 21300000, guid: 6da3656c7eb5d6a49976db51471ec886, type: 3}
+  - {fileID: 21300000, guid: 6c678b0e68c01b647bad4b8784dc6a5f, type: 3}
+  - {fileID: 21300000, guid: 0f4c779f892b26a4887b11350eb65a7a, type: 3}
+  - {fileID: 21300000, guid: d02c20bfd4bdefe40a6d7689a954c2ac, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - Group 3
+  - cat
+  - dog
+  - Group 1_0
+  - Candle Icon Highlight
+  - gavazn
+  - sheep
+  - pig
+  - Arrow
+  - Rectangle 48
+  - Candle Icon
+  m_RenderDataMap: {}
+  m_Tag: Atlas6
+  m_IsVariant: 0

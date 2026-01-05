@@ -1,0 +1,100 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Atlas8
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings:
+    - serializedVersion: 3
+      m_BuildTarget: DefaultTexturePlatform
+      m_MaxTextureSize: 8192
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: -1
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 1
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    packingSettings:
+      serializedVersion: 2
+      padding: 4
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 1
+      enableTightPacking: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 102900000, guid: 59e78ea02366dd54ebc42d281a6d1108, type: 3}
+    - {fileID: 102900000, guid: 484cf9c6a8b2b7747ade15c7e6bd306d, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 42298980f39f28a4c9428c2e14c3abdf, type: 3}
+  - {fileID: 21300000, guid: cc907a318c5c4734d81f53a4de07056f, type: 3}
+  - {fileID: 21300000, guid: 1d1003521b6a3464c84cbefc2cece627, type: 3}
+  - {fileID: 21300000, guid: df2a1072b10219e44b0f9fcc0cb02f8f, type: 3}
+  - {fileID: 21300000, guid: f575448263688f04dbdca32e84198e59, type: 3}
+  - {fileID: 21300000, guid: 94fa24c24d70e46429fccd9c5906fa0e, type: 3}
+  - {fileID: 21300000, guid: d7413263978bae944909f4555fbb64d5, type: 3}
+  - {fileID: 21300000, guid: d4620ab4da0d32644bd39cc1a762c2b5, type: 3}
+  - {fileID: 21300000, guid: 28381da6f89c6ff44b4602b341503fea, type: 3}
+  - {fileID: 21300000, guid: be6d9c978f04fb347b0f989f1d0e34d3, type: 3}
+  - {fileID: 21300000, guid: 57e2ebc73a72c9044bd3520bf5099112, type: 3}
+  - {fileID: 21300000, guid: f935e3f709a6a4f43866bec6c46bbda6, type: 3}
+  - {fileID: 21300000, guid: 0b476fa8e753e4349b3b7ae2e6794d5c, type: 3}
+  - {fileID: 21300000, guid: d9c1efc8b6bc55441a96038b22df09ba, type: 3}
+  - {fileID: 21300000, guid: 05603fd8ca011044bb6c960d7559cc76, type: 3}
+  - {fileID: 21300000, guid: ad528e4940fba0944a6c53b001fb4657, type: 3}
+  - {fileID: 21300000, guid: 4c92282bc803e6b45bf804953f1b9bd8, type: 3}
+  - {fileID: 21300000, guid: dbada00ca895a9e4b853df98fa6432bf, type: 3}
+  - {fileID: 21300000, guid: 1e21c98dd126ff94bac876130e2c8d97, type: 3}
+  - {fileID: 21300000, guid: 2c9568cddf4cdae49acc6fc5eef3173c, type: 3}
+  - {fileID: 21300000, guid: a83834ee86b56aa408d61f83eb221a6f, type: 3}
+  - {fileID: 21300000, guid: d79bc9af32639824d818f490e1f7dc30, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - details
+  - bgg
+  - GuestBook Background
+  - BackGround
+  - Guest Book Icon Highlight
+  - Bear Portrait
+  - Guest Book Icon
+  - Cat Portrait
+  - Owl Portrait
+  - Dog Portrait
+  - Raccoon Portrait
+  - Deer Portrait
+  - Bg
+  - Panda Portrait
+  - Pig Portrait
+  - Start
+  - Dead
+  - Koala Portrait
+  - Alive
+  - Border
+  - Sheep Portrait
+  - GuestBook Background_English
+  m_RenderDataMap: {}
+  m_Tag: Atlas8
+  m_IsVariant: 0

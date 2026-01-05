@@ -1,0 +1,153 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2595145157031279547
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8514967223728759076}
+  - component: {fileID: 6826892478589712262}
+  - component: {fileID: 6721705958059571768}
+  - component: {fileID: -8944117422183408436}
+  - component: {fileID: 1601758622122431134}
+  - component: {fileID: 4141032881158913071}
+  - component: {fileID: 5155682244599196418}
+  m_Layer: 0
+  m_Name: GameManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8514967223728759076
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2595145157031279547}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -6.130022, y: -3.1768787, z: -99.43591}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6826892478589712262
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2595145157031279547}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b91ecbcc199f4492b9a91e820070131, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sceneId: 0
+  serverOnly: 1
+  visible: 0
+  m_AssetId: 04f1c531d21aaed48bfb203a1735c523
+  hasSpawned: 0
+--- !u!114 &6721705958059571768
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2595145157031279547}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 173e5328cdac0ed49bfff12e787108ad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  syncMode: 0
+  syncInterval: 0.1
+  winChecker: {fileID: -8944117422183408436}
+  taskManager: {fileID: 1601758622122431134}
+  rolePicker: {fileID: 4141032881158913071}
+  guestBookManager: {fileID: 5155682244599196418}
+  lightSabotageManagerPrefab: {fileID: 9134403960803632697, guid: e182b68648daa5047801dccbb524820a, type: 3}
+  bombManagerPrefab: {fileID: 8387966848774617519, guid: da18e0ef20db56e4ba5a9af5631cd89a, type: 3}
+  murdererCooldown: 45
+  startingMurdererCooldown: 45
+  voteButtonStartingCooldown: 60
+  gameIsRunning: 0
+  gameIsDone: 0
+  voteButton: {fileID: 0}
+--- !u!114 &-8944117422183408436
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2595145157031279547}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cdb0af71423c1464282a7a02461b16c8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  syncMode: 0
+  syncInterval: 0.1
+  gameManager: {fileID: 6721705958059571768}
+  taskManager: {fileID: 1601758622122431134}
+  endGameDelay: 20
+--- !u!114 &1601758622122431134
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2595145157031279547}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 989c13355c0b122459b8e8607f487261, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  syncMode: 0
+  syncInterval: 0.1
+  gameManager: {fileID: 6721705958059571768}
+  howManyTasksForEachPlayer: 4
+  tasksDoneCount: 0
+  allTasksCount: 0
+--- !u!114 &4141032881158913071
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2595145157031279547}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9cdb081378681c409c7826ef09f0612, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  syncMode: 0
+  syncInterval: 0.1
+  gameManager: {fileID: 6721705958059571768}
+  listOfRolePickRules:
+  - {fileID: 11400000, guid: 4d8c951d6e0f7874ba61c55f565afbb5, type: 2}
+  - {fileID: 11400000, guid: fe7d7c7776ca7704ea65233c0d68bb82, type: 2}
+  - {fileID: 11400000, guid: f55cb84cba5272c4981b9ebbc82f2fd4, type: 2}
+  - {fileID: 11400000, guid: 098b2686c2a77cf4d96a136b5682a564, type: 2}
+  - {fileID: 11400000, guid: abe794a90f875674aa17849fc1818e65, type: 2}
+  - {fileID: 11400000, guid: cbbc684430ab8ca49821e198bae4f76e, type: 2}
+  - {fileID: 11400000, guid: f2c5ec0ad59492c4093c1e45439b74c4, type: 2}
+--- !u!114 &5155682244599196418
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2595145157031279547}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56389d73ab198aa4ab6e153effb09e42, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  syncMode: 0
+  syncInterval: 0.1

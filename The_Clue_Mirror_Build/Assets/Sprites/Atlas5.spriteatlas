@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Atlas5
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings:
+    - serializedVersion: 3
+      m_BuildTarget: DefaultTexturePlatform
+      m_MaxTextureSize: 8192
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: -1
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 1
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    packingSettings:
+      serializedVersion: 2
+      padding: 4
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 1
+      enableTightPacking: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 2800000, guid: 92cabadb29b267743a1282112a63a5ea, type: 3}
+    - {fileID: 2800000, guid: 7f81bfc353c0e174b8f8483c55b84284, type: 3}
+    - {fileID: 2800000, guid: 3052200498dd28b4597d04d8e1bfa99f, type: 3}
+    - {fileID: 2800000, guid: 757a0c65b60de6f47954620a37666ea5, type: 3}
+    - {fileID: 2800000, guid: 8382551a9c7a4d841b3b50adf19f4c3b, type: 3}
+    - {fileID: 2800000, guid: 9f889f668437afe4da868fbee4814f29, type: 3}
+    - {fileID: 2800000, guid: 2a530bf626fa4e84dad384120159d47f, type: 3}
+    - {fileID: 2800000, guid: f54e0445c92b4df489abf9649d49cb9e, type: 3}
+    - {fileID: 2800000, guid: 3f20f296b9f4b404facc8e505b3014a3, type: 3}
+    - {fileID: 2800000, guid: 59047e6508d240b45afbe9ba515d13bf, type: 3}
+    - {fileID: 2800000, guid: 0b0c95385d3610c43b8642323aa4dbc5, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 7f81bfc353c0e174b8f8483c55b84284, type: 3}
+  - {fileID: 21300000, guid: 3052200498dd28b4597d04d8e1bfa99f, type: 3}
+  - {fileID: 21300000, guid: f54e0445c92b4df489abf9649d49cb9e, type: 3}
+  - {fileID: 21300000, guid: 757a0c65b60de6f47954620a37666ea5, type: 3}
+  - {fileID: 21300000, guid: 59047e6508d240b45afbe9ba515d13bf, type: 3}
+  - {fileID: 21300000, guid: 9f889f668437afe4da868fbee4814f29, type: 3}
+  - {fileID: 21300000, guid: 3f20f296b9f4b404facc8e505b3014a3, type: 3}
+  - {fileID: 21300000, guid: 2a530bf626fa4e84dad384120159d47f, type: 3}
+  - {fileID: 21300000, guid: 0b0c95385d3610c43b8642323aa4dbc5, type: 3}
+  - {fileID: 21300000, guid: 8382551a9c7a4d841b3b50adf19f4c3b, type: 3}
+  - {fileID: 21300000, guid: 92cabadb29b267743a1282112a63a5ea, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - CheckBox_Tick
+  - DeathScreen
+  - fi-rr-eye
+  - DeathScreen_Blood1
+  - Group 217
+  - Error White
+  - Group 152 (1)
+  - Error
+  - Icon
+  - DeathScreen_Blood2
+  - CheckBox
+  m_RenderDataMap: {}
+  m_Tag: Atlas5
+  m_IsVariant: 0

@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "488532209795",
+    "project_id": "the-clue-951a5",
+    "storage_bucket": "the-clue-951a5.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:488532209795:android:a996fb72ffbb2cbe692bb6",
+        "android_client_info": {
+          "package_name": "com.ReaperStudio.TheClue"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "488532209795-mukhjo7fhcgke5tvl3h7nb905r0o8f3g.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBlz-O00GKC0sb99iA26FjHtAUO90LUdb0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "488532209795-mukhjo7fhcgke5tvl3h7nb905r0o8f3g.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:488532209795:android:13a50344d3e8432b692bb6",
+        "android_client_info": {
+          "package_name": "com.ReaperStudio.TheSecretofTheMansion"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "488532209795-mukhjo7fhcgke5tvl3h7nb905r0o8f3g.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBlz-O00GKC0sb99iA26FjHtAUO90LUdb0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "488532209795-mukhjo7fhcgke5tvl3h7nb905r0o8f3g.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

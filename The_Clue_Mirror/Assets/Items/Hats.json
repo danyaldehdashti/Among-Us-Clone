@@ -1,0 +1,65 @@
+{
+    "Items" : 
+    [
+        {
+            "name": "",
+            "goldPrice" : 1000,
+            "type" : "Hat",
+            "id" : 0
+        },
+        {
+            "name": "",
+            "goldPrice" : 1000,
+            "type" : "Hat",
+            "id" : 1
+        },
+        {
+            "name": "",
+            "goldPrice" : 1000,
+            "type" : "Hat",
+            "id" : 2
+        },
+        {
+            "name": "",
+            "goldPrice" : 1000,
+            "type" : "Hat",
+            "id" : 3
+        },
+        {
+            "name": "",
+            "goldPrice" : 1000,
+            "type" : "Hat",
+            "id" : 4
+        },
+        {
+            "name": "",
+            "goldPrice" : 1000,
+            "type" : "Hat",
+            "id" : 5
+        },
+        {
+            "name": "",
+            "goldPrice" : 1000,
+            "type" : "Hat",
+            "id" : 6
+        },
+        {
+            "name": "",
+            "goldPrice" : 1000,
+            "type" : "Hat",
+            "id" : 7
+        },
+        {
+            "name": "",
+            "goldPrice" : 1000,
+            "type" : "Hat",
+            "id" : 8
+        },
+        {
+            "name": "",
+            "goldPrice" : 1000,
+            "type" : "Hat",
+            "id" : 9
+        }    
+    ]
+}

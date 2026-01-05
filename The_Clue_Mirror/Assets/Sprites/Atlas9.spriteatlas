@@ -1,0 +1,162 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Atlas9
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings:
+    - serializedVersion: 3
+      m_BuildTarget: DefaultTexturePlatform
+      m_MaxTextureSize: 8192
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: -1
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 1
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 0
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    packingSettings:
+      serializedVersion: 2
+      padding: 4
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 1
+      enableTightPacking: 0
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 102900000, guid: 1fe49d7d9e0586042afdfdf173c8d4ee, type: 3}
+    - {fileID: 102900000, guid: ec6897dd8ac75c14186c6d51613e653e, type: 3}
+    - {fileID: 102900000, guid: b858f5bf813afe046b2690f035e040d8, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+    packedSpriteRenderDataKeys:
+    - 1db7aca0577ca5946a60ba81147b88fc: 21300000
+    - e3da2831aaf9c334e85f5fc25e259d72: 21300000
+    - 42a0d442aabd22341ab9646d6fe13b84: 21300000
+    - 3e764752b3da5994a93ba87f069ed3f4: 21300000
+    - f59ce1d243a540643abda9118b0232cb: 21300000
+    - 3353d0f2384363b40b3c4a64a8c08b5e: 21300000
+    - 3e6b0ea41b0fa064e8e1ba90e0034984: 21300000
+    - fb9afdb5b8d6523449d93f3e75a0ce7f: 21300000
+    - 7c2d9db62c67add48bd88e67b2a2580f: -3076003815077333320
+    - 8bbb7977c5f8c23449c4012c39c2f932: 21300000
+    - e4817f87ff3353748b9cda471a357931: 21300000
+    - 0ffb83a7cc81d0d4882b628a88681bcb: 21300000
+    - 3985ebe7c4b3d1d4a8834ced8040c1e3: 21300000
+    - 551c3b18c2a214a418773b7cdec8a118: 21300000
+    - c883c0585c91b8447b0d34aa087bf2a2: 21300000
+    - 41cd9de95a475ce4591a252da0c05b2d: 21300000
+    - 0f7adff94a33d5d40bf92d2b7cbca7e0: 21300000
+    - 9f3e150aafa50da459520095d90fcef9: 21300000
+    - 8860401ac65098d46af2767b7bced5e5: 21300000
+    - fa8bc2daec2606c4f8bd042365475b2a: 21300000
+    - 6404a83b83fd73e4c843bace638c2766: 21300000
+    - ca76475b74baf51499cf0aa541b5f64d: 2247101759180596885
+    - d5d169cbbeea6614d99a116186ee7d91: 21300000
+    - 66420f1c6ff7c204895e474f4c734f54: 21300000
+    - 5ac8c05df6c78104c8765e40817281ad: 21300000
+    - e4f922bd51607244aac31a6665ff57eb: 21300000
+    - 25a49bcdb8c2cc84aa5206772459dc93: 21300000
+    - 2dfae55ed37695f4dbc268c23e4fd1fc: 21300000
+    - 141a8d9ee0e3e024591aef943b8b668a: 21300000
+    - 3ccf12fe956b8894d88d8132e70138e1: 21300000
+    - 641d617f55fbe784ab3692de11719507: 21300000
+    - e9e1b59f4d0c0da48b924a045b3e7a53: 21300000
+    - 9aad40bffa9794246941583bdd21a980: 21300000
+    - ebef0edf0229e2441bad301682e368e5: 21300000
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 1db7aca0577ca5946a60ba81147b88fc, type: 3}
+  - {fileID: 21300000, guid: e3da2831aaf9c334e85f5fc25e259d72, type: 3}
+  - {fileID: 21300000, guid: 42a0d442aabd22341ab9646d6fe13b84, type: 3}
+  - {fileID: 21300000, guid: 3e764752b3da5994a93ba87f069ed3f4, type: 3}
+  - {fileID: 21300000, guid: f59ce1d243a540643abda9118b0232cb, type: 3}
+  - {fileID: 21300000, guid: 3353d0f2384363b40b3c4a64a8c08b5e, type: 3}
+  - {fileID: 21300000, guid: 3e6b0ea41b0fa064e8e1ba90e0034984, type: 3}
+  - {fileID: 21300000, guid: fb9afdb5b8d6523449d93f3e75a0ce7f, type: 3}
+  - {fileID: -3076003815077333320, guid: 7c2d9db62c67add48bd88e67b2a2580f, type: 3}
+  - {fileID: 21300000, guid: 8bbb7977c5f8c23449c4012c39c2f932, type: 3}
+  - {fileID: 21300000, guid: e4817f87ff3353748b9cda471a357931, type: 3}
+  - {fileID: 21300000, guid: 0ffb83a7cc81d0d4882b628a88681bcb, type: 3}
+  - {fileID: 21300000, guid: 3985ebe7c4b3d1d4a8834ced8040c1e3, type: 3}
+  - {fileID: 21300000, guid: 551c3b18c2a214a418773b7cdec8a118, type: 3}
+  - {fileID: 21300000, guid: c883c0585c91b8447b0d34aa087bf2a2, type: 3}
+  - {fileID: 21300000, guid: 41cd9de95a475ce4591a252da0c05b2d, type: 3}
+  - {fileID: 21300000, guid: 0f7adff94a33d5d40bf92d2b7cbca7e0, type: 3}
+  - {fileID: 21300000, guid: 9f3e150aafa50da459520095d90fcef9, type: 3}
+  - {fileID: 21300000, guid: 8860401ac65098d46af2767b7bced5e5, type: 3}
+  - {fileID: 21300000, guid: fa8bc2daec2606c4f8bd042365475b2a, type: 3}
+  - {fileID: 21300000, guid: 6404a83b83fd73e4c843bace638c2766, type: 3}
+  - {fileID: 2247101759180596885, guid: ca76475b74baf51499cf0aa541b5f64d, type: 3}
+  - {fileID: 21300000, guid: d5d169cbbeea6614d99a116186ee7d91, type: 3}
+  - {fileID: 21300000, guid: 66420f1c6ff7c204895e474f4c734f54, type: 3}
+  - {fileID: 21300000, guid: 5ac8c05df6c78104c8765e40817281ad, type: 3}
+  - {fileID: 21300000, guid: e4f922bd51607244aac31a6665ff57eb, type: 3}
+  - {fileID: 21300000, guid: 25a49bcdb8c2cc84aa5206772459dc93, type: 3}
+  - {fileID: 21300000, guid: 2dfae55ed37695f4dbc268c23e4fd1fc, type: 3}
+  - {fileID: 21300000, guid: 141a8d9ee0e3e024591aef943b8b668a, type: 3}
+  - {fileID: 21300000, guid: 3ccf12fe956b8894d88d8132e70138e1, type: 3}
+  - {fileID: 21300000, guid: 641d617f55fbe784ab3692de11719507, type: 3}
+  - {fileID: 21300000, guid: e9e1b59f4d0c0da48b924a045b3e7a53, type: 3}
+  - {fileID: 21300000, guid: 9aad40bffa9794246941583bdd21a980, type: 3}
+  - {fileID: 21300000, guid: ebef0edf0229e2441bad301682e368e5, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - Highlight (3)
+  - Highlight (2)
+  - CharacterIndicator
+  - Fire
+  - Highlight (1)
+  - FireHightlight
+  - map1+final1
+  - Ellipse 96
+  - Group 143_0
+  - Highlight (4)
+  - Puzzle
+  - Asset 10@4x
+  - map1+final (1)
+  - 2
+  - Group 99
+  - Group 140
+  - OpenTheLock
+  - Asset 2@4x
+  - minimap
+  - Final Map(No door)
+  - tab map
+  - Asset 8@4x_0
+  - Mark
+  - Group 141
+  - Group 207 (1)
+  - FindGameObject
+  - 10PlayerMap
+  - map2+wallcode (1)
+  - 1
+  - Untitsdaled-1 3
+  - Asset 9@4x
+  - 3
+  - Asset 3@4x
+  - TypeWriter
+  m_RenderDataMap: {}
+  m_Tag: Atlas9
+  m_IsVariant: 0

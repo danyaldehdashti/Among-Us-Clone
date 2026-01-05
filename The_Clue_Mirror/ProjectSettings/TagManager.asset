@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Interactable
+  - Spawn
+  - Corpse
+  - Setting
+  - Hower
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Ghosts
+  - Water
+  - UI
+  - Walls
+  - Players
+  - Interactable
+  - Black
+  - Mask
+  - Light
+  - Fog
+  - MiniGames Colliders
+  - ShadowCaster
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Vent
+    uniqueID: 2672820835
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Fog
+    uniqueID: 1177595827
+    locked: 0
+  - name: NotFog
+    uniqueID: 924072345
+    locked: 0
+  - name: First Character
+    uniqueID: 297261859
+    locked: 0
+  - name: Second Character
+    uniqueID: 582494383
+    locked: 0

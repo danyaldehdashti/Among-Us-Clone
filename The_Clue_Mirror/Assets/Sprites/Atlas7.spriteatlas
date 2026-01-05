@@ -1,0 +1,97 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Atlas7
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings:
+    - serializedVersion: 3
+      m_BuildTarget: DefaultTexturePlatform
+      m_MaxTextureSize: 8192
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: -1
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 1
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 0
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    packingSettings:
+      serializedVersion: 2
+      padding: 4
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 1
+      enableTightPacking: 0
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 102900000, guid: 71d5bec6f6a48c446bbd27bc1e1521b3, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+    packedSpriteRenderDataKeys:
+    - 7506a431240091a4c9e3836cffdf7e5d: 21300000
+    - f5a44f22972df524d91ffe03ffcf6c87: 21300000
+    - 558edc320ccd1d443bd12f409326d8bb: 21300000
+    - 0744704214db44f4ba19313d20fea3ec: 21300000
+    - acb67983893c6644f85e3682e801dea6: 21300000
+    - 688c0194ec5cf7b4596dfa6ff4d2ccfd: 21300000
+    - 0879d035d5f49b44f95cd4bf21ab9fa4: 21300000
+    - e5790555b1b174842aee2153d791a5fc: 21300000
+    - c2b5a1e682ed9d248ac579383bf42bb9: 21300000
+    - 6ad666189e4e82a41a3e0f3eeb3e441b: 21300000
+    - 88b0d33963f96a84ca122466c60efba2: 21300000
+    - 8a694c9b532f9d440ac41be1d106a1bd: 21300000
+    - 1644623cc49a6db4b8f93727c426ae22: 21300000
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 7506a431240091a4c9e3836cffdf7e5d, type: 3}
+  - {fileID: 21300000, guid: f5a44f22972df524d91ffe03ffcf6c87, type: 3}
+  - {fileID: 21300000, guid: 558edc320ccd1d443bd12f409326d8bb, type: 3}
+  - {fileID: 21300000, guid: 0744704214db44f4ba19313d20fea3ec, type: 3}
+  - {fileID: 21300000, guid: acb67983893c6644f85e3682e801dea6, type: 3}
+  - {fileID: 21300000, guid: 688c0194ec5cf7b4596dfa6ff4d2ccfd, type: 3}
+  - {fileID: 21300000, guid: 0879d035d5f49b44f95cd4bf21ab9fa4, type: 3}
+  - {fileID: 21300000, guid: e5790555b1b174842aee2153d791a5fc, type: 3}
+  - {fileID: 21300000, guid: c2b5a1e682ed9d248ac579383bf42bb9, type: 3}
+  - {fileID: 21300000, guid: 6ad666189e4e82a41a3e0f3eeb3e441b, type: 3}
+  - {fileID: 21300000, guid: 88b0d33963f96a84ca122466c60efba2, type: 3}
+  - {fileID: 21300000, guid: 8a694c9b532f9d440ac41be1d106a1bd, type: 3}
+  - {fileID: 21300000, guid: 1644623cc49a6db4b8f93727c426ae22, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - Notice
+  - Background
+  - Dog
+  - Cat
+  - Bars
+  - Pig
+  - Panda
+  - Raccoon
+  - Bear
+  - Sheep
+  - Deer
+  - Owl
+  - Koala
+  m_RenderDataMap: {}
+  m_Tag: Atlas7
+  m_IsVariant: 0

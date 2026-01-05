@@ -1,0 +1,23 @@
+{
+    "Items":
+    [
+        {
+            "name" : "5Gems",
+            "gemsObtained" : 5,
+            "goldPrice" : 1000,
+            "id" : 19
+        },
+        {
+            "name" : "10Gems",
+            "gemsObtained" : 10,
+            "goldPrice" : 1800,
+            "id" : 20
+        },
+        {
+            "name" : "20Gems",
+            "gemsObtained" : 20,
+            "goldPrice" : 3400,
+            "id" : 21
+        }
+    ]
+}
